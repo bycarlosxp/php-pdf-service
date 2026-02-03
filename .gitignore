@@ -1,0 +1,4 @@
+/vendor/
+/generated/*.pdf
+.env
+composer.lock
